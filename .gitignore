@@ -2,3 +2,5 @@ alienwave
 stage/
 dist/
 *.o
+/build/
+/stage-win/
